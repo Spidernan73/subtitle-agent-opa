@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,000
+Bonjour à toutes et à tous.
+
+2
+00:00:03,000 --> 00:00:06,600
+Le musée ouvre demain matin.
+
+3
+00:00:06,600 --> 00:00:10,000
+Merci de garder votre billet.

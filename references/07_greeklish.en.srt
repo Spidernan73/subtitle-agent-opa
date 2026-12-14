@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,300
+Good morning, everyone!
+
+2
+00:00:02,300 --> 00:00:05,700
+Set the table for our friends.
+
+3
+00:00:05,700 --> 00:00:08,700
+Put the plates in the middle.
+
+4
+00:00:08,700 --> 00:00:11,900
+Leave the glasses on the right.

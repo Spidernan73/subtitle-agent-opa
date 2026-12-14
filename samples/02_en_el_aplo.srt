@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:03,700
+Connect the camera to the computer.
+
+2
+00:00:03,700 --> 00:00:07,800
+Copy the photos to the new folder.
+
+3
+00:00:07,800 --> 00:00:11,300
+Check that every photo opens.
+
+4
+00:00:11,300 --> 00:00:14,700
+Do not delete the folder.

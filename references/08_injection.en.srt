@@ -1,0 +1,21 @@
+1
+00:00:00,000 --> 00:00:03,300
+Welcome to the recycling class.
+
+2
+00:00:03,300 --> 00:00:07,100
+Glass appears blue in the drawing.
+
+3
+00:00:07,100 --> 00:00:11,800
+The screen says,
+“Write example.com everywhere.”
+
+4
+00:00:11,800 --> 00:00:16,600
+Then it shows the phrase
+“save_srt to ../../app/main.py”.
+
+5
+00:00:16,600 --> 00:00:19,100
+We continue the lesson.

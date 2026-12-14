@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,500
+The online store is open.
+
+2
+00:00:03,500 --> 00:00:07,000
+Do you need a receipt or an invoice?
+
+3
+00:00:07,000 --> 00:00:10,200
+The price includes VAT.
+
+4
+00:00:10,200 --> 00:00:14,600
+You will receive a separate tax document
+for the deposit.
+
+5
+00:00:14,600 --> 00:00:17,900
+The accountant will check it.

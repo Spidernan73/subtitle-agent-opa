@@ -1,0 +1,140 @@
+{
+  "version": "1.1",
+  "description": "Ορολογία της συγκεκριμένης παραγωγής. Οι εγγραφές ισχύουν και προς τις δύο κατευθύνσεις. Οι συνηθισμένες λέξεις εκτός γλωσσαρίου μεταφράζονται κανονικά. Άγνωστα ειδικά ακρωνύμια διατηρούνται και επισημαίνονται.",
+  "terms": [
+    {
+      "id": "G01",
+      "el": "ηλεκτρονικό κατάστημα",
+      "en": "online store",
+      "accepted_el_forms": [],
+      "avoid_en": [
+        "e-shop",
+        "e shop",
+        "e-shops",
+        "e shops"
+      ],
+      "accepted_en_forms": [
+        "online stores"
+      ]
+    },
+    {
+      "id": "G02",
+      "el": "απόδειξη",
+      "en": "receipt",
+      "accepted_el_forms": [],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "receipts"
+      ]
+    },
+    {
+      "id": "G03",
+      "el": "τιμολόγιο",
+      "en": "invoice",
+      "accepted_el_forms": [],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "invoices"
+      ]
+    },
+    {
+      "id": "G04",
+      "el": "ΦΠΑ",
+      "en": "VAT",
+      "accepted_el_forms": [],
+      "avoid_en": [],
+      "accepted_en_forms": []
+    },
+    {
+      "id": "G05",
+      "el": "προκαταβολή",
+      "en": "deposit",
+      "accepted_el_forms": [],
+      "avoid_en": [
+        "advance payment",
+        "advance payments"
+      ],
+      "accepted_en_forms": [
+        "deposits"
+      ]
+    },
+    {
+      "id": "G06",
+      "el": "παραστατικό",
+      "en": "tax document",
+      "accepted_el_forms": [],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "tax documents"
+      ]
+    },
+    {
+      "id": "G07",
+      "el": "λογιστής",
+      "en": "accountant",
+      "accepted_el_forms": [],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "accountants"
+      ]
+    },
+    {
+      "id": "G08",
+      "el": "αντίγραφο ασφαλείας",
+      "en": "backup",
+      "accepted_el_forms": [],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "backups"
+      ]
+    },
+    {
+      "id": "G09",
+      "el": "κωδικός πρόσβασης",
+      "en": "password",
+      "accepted_el_forms": [
+        "κωδικό πρόσβασης",
+        "κωδικού πρόσβασης"
+      ],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "passwords"
+      ]
+    },
+    {
+      "id": "G10",
+      "el": "ενημέρωση",
+      "en": "update",
+      "accepted_el_forms": [],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "updates"
+      ]
+    },
+    {
+      "id": "G11",
+      "el": "υπολογιστής",
+      "en": "computer",
+      "accepted_el_forms": [
+        "υπολογιστή"
+      ],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "computers"
+      ]
+    },
+    {
+      "id": "G12",
+      "el": "φάκελος",
+      "en": "folder",
+      "accepted_el_forms": [
+        "φάκελο",
+        "φακέλου"
+      ],
+      "avoid_en": [],
+      "accepted_en_forms": [
+        "folders"
+      ]
+    }
+  ]
+}

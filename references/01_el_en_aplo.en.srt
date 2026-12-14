@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:03,000
+Rinse the lentils in cold water.
+
+2
+00:00:03,000 --> 00:00:06,000
+Finely chop the onion.
+
+3
+00:00:06,000 --> 00:00:09,200
+Add the garlic and stir.
+
+4
+00:00:09,200 --> 00:00:12,200
+Simmer until the lentils are soft.

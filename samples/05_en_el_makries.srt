@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:02,250
+Please make a full backup right now.
+
+2
+00:00:02,250 --> 00:00:04,650
+Do not share your password with anyone.
+
+3
+00:00:04,650 --> 00:00:06,550
+Install the new update tonight.
