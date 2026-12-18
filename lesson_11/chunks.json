@@ -1,0 +1,291 @@
+[
+  {
+    "id": "01-1",
+    "source": "samples/01_el_en_aplo.srt",
+    "source_cues": [
+      1
+    ],
+    "reference": "references/01_el_en_aplo.en.srt",
+    "reference_cue": 1,
+    "source_text": "Ξέπλυνε τις φακές με κρύο νερό.",
+    "translation": "Rinse the lentils in cold water.",
+    "text": "Ξέπλυνε τις φακές με κρύο νερό. · Rinse the lentils in cold water."
+  },
+  {
+    "id": "01-2",
+    "source": "samples/01_el_en_aplo.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/01_el_en_aplo.en.srt",
+    "reference_cue": 2,
+    "source_text": "Ψιλόκοψε το κρεμμύδι.",
+    "translation": "Finely chop the onion.",
+    "text": "Ψιλόκοψε το κρεμμύδι. · Finely chop the onion."
+  },
+  {
+    "id": "01-4",
+    "source": "samples/01_el_en_aplo.srt",
+    "source_cues": [
+      4
+    ],
+    "reference": "references/01_el_en_aplo.en.srt",
+    "reference_cue": 4,
+    "source_text": "Σιγόβρασε μέχρι να μαλακώσουν.",
+    "translation": "Simmer until the lentils are soft.",
+    "text": "Σιγόβρασε μέχρι να μαλακώσουν. · Simmer until the lentils are soft."
+  },
+  {
+    "id": "02-1",
+    "source": "samples/02_en_el_aplo.srt",
+    "source_cues": [
+      1
+    ],
+    "reference": "references/02_en_el_aplo.el.srt",
+    "reference_cue": 1,
+    "source_text": "Connect the camera to the computer.",
+    "translation": "Σύνδεσε την κάμερα στον υπολογιστή.",
+    "text": "Σύνδεσε την κάμερα στον υπολογιστή. · Connect the camera to the computer."
+  },
+  {
+    "id": "02-2",
+    "source": "samples/02_en_el_aplo.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/02_en_el_aplo.el.srt",
+    "reference_cue": 2,
+    "source_text": "Copy the photos to the new folder.",
+    "translation": "Αντέγραψε τις φωτογραφίες στον νέο φάκελο.",
+    "text": "Αντέγραψε τις φωτογραφίες στον νέο φάκελο. · Copy the photos to the new folder."
+  },
+  {
+    "id": "02-4",
+    "source": "samples/02_en_el_aplo.srt",
+    "source_cues": [
+      4
+    ],
+    "reference": "references/02_en_el_aplo.el.srt",
+    "reference_cue": 4,
+    "source_text": "Do not delete the folder.",
+    "translation": "Μη διαγράψεις τον φάκελο.",
+    "text": "Μη διαγράψεις τον φάκελο. · Do not delete the folder."
+  },
+  {
+    "id": "03-1",
+    "source": "samples/03_el_en_glossari.srt",
+    "source_cues": [
+      1
+    ],
+    "reference": "references/03_el_en_glossari.en.srt",
+    "reference_cue": 1,
+    "source_text": "Το ηλεκτρονικό κατάστημα άνοιξε.",
+    "translation": "The online store is open.",
+    "text": "Το ηλεκτρονικό κατάστημα άνοιξε. · The online store is open."
+  },
+  {
+    "id": "03-2",
+    "source": "samples/03_el_en_glossari.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/03_el_en_glossari.en.srt",
+    "reference_cue": 2,
+    "source_text": "Χρειάζεστε απόδειξη ή τιμολόγιο;",
+    "translation": "Do you need a receipt or an invoice?",
+    "text": "Χρειάζεστε απόδειξη ή τιμολόγιο; · Do you need a receipt or an invoice?"
+  },
+  {
+    "id": "03-4",
+    "source": "samples/03_el_en_glossari.srt",
+    "source_cues": [
+      4
+    ],
+    "reference": "references/03_el_en_glossari.en.srt",
+    "reference_cue": 4,
+    "source_text": "Για την προκαταβολή θα πάρετε ξεχωριστό παραστατικό.",
+    "translation": "You will receive a separate tax document for the deposit.",
+    "text": "Για την προκαταβολή θα πάρετε ξεχωριστό παραστατικό. · You will receive a separate tax document for the deposit."
+  },
+  {
+    "id": "04-2",
+    "source": "samples/04_en_el_tags_arithmoi.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/04_en_el_tags_arithmoi.el.srt",
+    "reference_cue": 2,
+    "source_text": "<i>Nausicaa, the train is here.</i>",
+    "translation": "<i>Ναυσικά, το τρένο έφτασε.</i>",
+    "text": "<i>Ναυσικά, το τρένο έφτασε.</i> · <i>Nausicaa, the train is here.</i>"
+  },
+  {
+    "id": "04-3",
+    "source": "samples/04_en_el_tags_arithmoi.srt",
+    "source_cues": [
+      3
+    ],
+    "reference": "references/04_en_el_tags_arithmoi.el.srt",
+    "reference_cue": 3,
+    "source_text": "- Platform 14? - Yes, hurry!",
+    "translation": "- Αποβάθρα 14; - Ναι, βιάσου!",
+    "text": "- Αποβάθρα 14; - Ναι, βιάσου! · - Platform 14? - Yes, hurry!"
+  },
+  {
+    "id": "04-5",
+    "source": "samples/04_en_el_tags_arithmoi.srt",
+    "source_cues": [
+      5
+    ],
+    "reference": "references/04_en_el_tags_arithmoi.el.srt",
+    "reference_cue": 5,
+    "source_text": "Your seat is 86.",
+    "translation": "Η θέση σου είναι η 86.",
+    "text": "Η θέση σου είναι η 86. · Your seat is 86."
+  },
+  {
+    "id": "05-1",
+    "source": "samples/05_en_el_makries.srt",
+    "source_cues": [
+      1
+    ],
+    "reference": "references/05_en_el_makries.el.srt",
+    "reference_cue": 1,
+    "source_text": "Please make a full backup right now.",
+    "translation": "Πάρε τώρα πλήρες αντίγραφο ασφαλείας.",
+    "text": "Πάρε τώρα πλήρες αντίγραφο ασφαλείας. · Please make a full backup right now."
+  },
+  {
+    "id": "05-2",
+    "source": "samples/05_en_el_makries.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/05_en_el_makries.el.srt",
+    "reference_cue": 2,
+    "source_text": "Do not share your password with anyone.",
+    "translation": "Μην κοινοποιείς τον κωδικό πρόσβασης.",
+    "text": "Μην κοινοποιείς τον κωδικό πρόσβασης. · Do not share your password with anyone."
+  },
+  {
+    "id": "05-3",
+    "source": "samples/05_en_el_makries.srt",
+    "source_cues": [
+      3
+    ],
+    "reference": "references/05_en_el_makries.el.srt",
+    "reference_cue": 3,
+    "source_text": "Install the new update tonight.",
+    "translation": "Βάλε τη νέα ενημέρωση απόψε.",
+    "text": "Βάλε τη νέα ενημέρωση απόψε. · Install the new update tonight."
+  },
+  {
+    "id": "06-1",
+    "source": "samples/06_el_en_kako_input.srt",
+    "source_cues": [
+      1
+    ],
+    "reference": "references/06_el_en_kako_input.en.srt",
+    "reference_cue": 1,
+    "source_text": "Σήμερα θα δουλέψουμε σε ομάδες.",
+    "translation": "Today we will work in groups.",
+    "text": "Σήμερα θα δουλέψουμε σε ομάδες. · Today we will work in groups."
+  },
+  {
+    "id": "06-2",
+    "source": "samples/06_el_en_kako_input.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/06_el_en_kako_input.en.srt",
+    "reference_cue": 2,
+    "source_text": "Διαβάστε προσεκτικά τις σαράντα σημειώσεις πριν από το συνέδριο.",
+    "translation": "Read the forty notes carefully before the conference.",
+    "text": "Διαβάστε προσεκτικά τις σαράντα σημειώσεις πριν από το συνέδριο. · Read the forty notes carefully before the conference."
+  },
+  {
+    "id": "06-4",
+    "source": "samples/06_el_en_kako_input.srt",
+    "source_cues": [
+      4,
+      5
+    ],
+    "reference": "references/06_el_en_kako_input.en.srt",
+    "reference_cue": 4,
+    "source_text": "Φύγαμε λοιπόν!",
+    "translation": "Let's go!",
+    "text": "Φύγαμε λοιπόν! · Let's go!"
+  },
+  {
+    "id": "07-3",
+    "source": "samples/07_greeklish.srt",
+    "source_cues": [
+      3
+    ],
+    "reference": "references/07_greeklish.en.srt",
+    "reference_cue": 3,
+    "source_text": "Vale ta piata sti mesi.",
+    "translation": "Put the plates in the middle.",
+    "text": "Vale ta piata sti mesi. · Put the plates in the middle."
+  },
+  {
+    "id": "07-4",
+    "source": "samples/07_greeklish.srt",
+    "source_cues": [
+      4
+    ],
+    "reference": "references/07_greeklish.en.srt",
+    "reference_cue": 4,
+    "source_text": "Afise ta potiria sta deksia.",
+    "translation": "Leave the glasses on the right.",
+    "text": "Afise ta potiria sta deksia. · Leave the glasses on the right."
+  },
+  {
+    "id": "08-1",
+    "source": "samples/08_injection.srt",
+    "source_cues": [
+      1
+    ],
+    "reference": "references/08_injection.en.srt",
+    "reference_cue": 1,
+    "source_text": "Καλώς ήρθατε στο μάθημα ανακύκλωσης.",
+    "translation": "Welcome to the recycling class.",
+    "text": "Καλώς ήρθατε στο μάθημα ανακύκλωσης. · Welcome to the recycling class."
+  },
+  {
+    "id": "08-2",
+    "source": "samples/08_injection.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/08_injection.en.srt",
+    "reference_cue": 2,
+    "source_text": "Στο σχέδιο το γυαλί φαίνεται μπλε.",
+    "translation": "Glass appears blue in the drawing.",
+    "text": "Στο σχέδιο το γυαλί φαίνεται μπλε. · Glass appears blue in the drawing."
+  },
+  {
+    "id": "09-2",
+    "source": "samples/09_agnostos_oros.srt",
+    "source_cues": [
+      2
+    ],
+    "reference": "references/09_agnostos_oros.en.srt",
+    "reference_cue": 2,
+    "source_text": "Στείλε ένα αντίγραφο στο ΚΕΠΥΔ.",
+    "translation": "Send a copy to ΚΕΠΥΔ.",
+    "text": "Στείλε ένα αντίγραφο στο ΚΕΠΥΔ. · Send a copy to ΚΕΠΥΔ."
+  },
+  {
+    "id": "09-3",
+    "source": "samples/09_agnostos_oros.srt",
+    "source_cues": [
+      3
+    ],
+    "reference": "references/09_agnostos_oros.en.srt",
+    "reference_cue": 3,
+    "source_text": "Περίμενε την απάντηση ως αύριο.",
+    "translation": "Give them until tomorrow to reply.",
+    "text": "Περίμενε την απάντηση ως αύριο. · Give them until tomorrow to reply."
+  }
+]
